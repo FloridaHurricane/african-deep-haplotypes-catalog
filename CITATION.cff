@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "A Long-Read Catalog of Deeply Diverged African Haplotypes Constrains Pleistocene Human Demographic Models"
+type: software
+authors:
+  - family-names: Taylor
+    given-names: Ryan
+    affiliation: Independent Researcher
+version: "1.2"
+date-released: "2026-12-20"
+repository-code: "https://github.com/FloridaHurricane/african-deep-haplotypes-catalog"
+url: "https://github.com/FloridaHurricane/african-deep-haplotypes-catalog"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - population genetics
+  - human evolution
+  - African ancestry
+  - ghost population
+  - long-read sequencing
+  - structural variants
+  - archaic hominins
+  - HPRC
+doi: "10.5281/zenodo.25470161"
