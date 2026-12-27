@@ -1,0 +1,378 @@
+{
+  "runtime_sec": 550.93,
+  "peak_rss_mb": 178.8,
+  "msprime_version": "1.4.5",
+  "params": {
+    "mu": 1.25e-08,
+    "gen_time": 29.0,
+    "n_segs": 80,
+    "seg_len": 5000000,
+    "n_boot": 1000,
+    "master_seed": 20261220,
+    "callable_gb": 2.3106
+  },
+  "gold_1560_aligned": {
+    "observed": {
+      "n_loci": 1560,
+      "loci_per_Gb": 675.1,
+      "span_rate_med": 0.6315,
+      "span_cM_med": 0.04024,
+      "span_cM_p90": 0.11071,
+      "within_med": 0.054,
+      "d_xy_med": 2.885
+    },
+    "regimes": {
+      "C_MidLatePleist_130ka": {
+        "n_loci": 367,
+        "effective_Gb": 0.3843,
+        "loci_per_Gb": 954.9,
+        "loci_per_Gb_ci95": [
+          864.3,
+          1039.2
+        ],
+        "span_rate_med": 0.5612,
+        "span_cM_med": 0.04162,
+        "span_cM_med_ci95": [
+          0.03863,
+          0.04662
+        ],
+        "span_cM_p90": 0.11732,
+        "within_med": 0.0179,
+        "d_xy_med": 2.765,
+        "d_xy_med_ci95": [
+          2.655,
+          2.86
+        ],
+        "composite_ks": 0.137,
+        "composite_ks_ci95": [
+          0.1282,
+          0.1641
+        ]
+      },
+      "E_WeakAFRStructure_Ragsdale": {
+        "n_loci": 201,
+        "effective_Gb": 0.3874,
+        "loci_per_Gb": 518.9,
+        "loci_per_Gb_ci95": [
+          448.0,
+          591.2
+        ],
+        "span_rate_med": 0.5533,
+        "span_cM_med": 0.03272,
+        "span_cM_med_ci95": [
+          0.02971,
+          0.03999
+        ],
+        "span_cM_p90": 0.08717,
+        "within_med": 0.05,
+        "d_xy_med": 2.718,
+        "d_xy_med_ci95": [
+          2.63,
+          2.803
+        ],
+        "composite_ks": 0.1216,
+        "composite_ks_ci95": [
+          0.1114,
+          0.1672
+        ]
+      },
+      "A_RecentGhost_18ka": {
+        "n_loci": 149,
+        "effective_Gb": 0.3626,
+        "loci_per_Gb": 410.9,
+        "loci_per_Gb_ci95": [
+          339.1,
+          482.2
+        ],
+        "span_rate_med": 0.5751,
+        "span_cM_med": 0.03166,
+        "span_cM_med_ci95": [
+          0.02839,
+          0.03503
+        ],
+        "span_cM_p90": 0.0737,
+        "within_med": 0.019,
+        "d_xy_med": 2.61,
+        "d_xy_med_ci95": [
+          2.521,
+          2.708
+        ],
+        "composite_ks": 0.1763,
+        "composite_ks_ci95": [
+          0.1525,
+          0.2378
+        ]
+      },
+      "B_LatePleist_45ka": {
+        "n_loci": 145,
+        "effective_Gb": 0.3632,
+        "loci_per_Gb": 399.3,
+        "loci_per_Gb_ci95": [
+          343.2,
+          460.4
+        ],
+        "span_rate_med": 0.4481,
+        "span_cM_med": 0.02492,
+        "span_cM_med_ci95": [
+          0.0225,
+          0.02902
+        ],
+        "span_cM_p90": 0.06783,
+        "within_med": 0.0333,
+        "d_xy_med": 2.587,
+        "d_xy_med_ci95": [
+          2.536,
+          2.708
+        ],
+        "composite_ks": 0.2153,
+        "composite_ks_ci95": [
+          0.1891,
+          0.2657
+        ]
+      },
+      "D_PureILS_Panmictic": {
+        "n_loci": 367,
+        "effective_Gb": 0.3951,
+        "loci_per_Gb": 928.9,
+        "loci_per_Gb_ci95": [
+          834.1,
+          1024.6
+        ],
+        "span_rate_med": 0.4944,
+        "span_cM_med": 0.03033,
+        "span_cM_med_ci95": [
+          0.02779,
+          0.03353
+        ],
+        "span_cM_p90": 0.08462,
+        "within_med": 0.0449,
+        "d_xy_med": 2.979,
+        "d_xy_med_ci95": [
+          2.883,
+          3.112
+        ],
+        "composite_ks": 0.1307,
+        "composite_ks_ci95": [
+          0.1188,
+          0.1602
+        ]
+      }
+    },
+    "pairwise_vs_C": {
+      "E_WeakAFRStructure_Ragsdale": {
+        "delta_ks_mean": -0.0087,
+        "delta_ks_ci95": [
+          -0.0374,
+          0.0235
+        ],
+        "boot_p_two_sided": 0.586
+      },
+      "A_RecentGhost_18ka": {
+        "delta_ks_mean": 0.0473,
+        "delta_ks_ci95": [
+          0.0058,
+          0.0931
+        ],
+        "boot_p_two_sided": 0.03
+      },
+      "B_LatePleist_45ka": {
+        "delta_ks_mean": 0.0814,
+        "delta_ks_ci95": [
+          0.035,
+          0.1289
+        ],
+        "boot_p_two_sided": 0.002
+      },
+      "D_PureILS_Panmictic": {
+        "delta_ks_mean": -0.0075,
+        "delta_ks_ci95": [
+          -0.0344,
+          0.0176
+        ],
+        "boot_p_two_sided": 0.572
+      }
+    }
+  },
+  "all_clean_5361_aligned": {
+    "observed": {
+      "n_loci": 5361,
+      "loci_per_Gb": 2320.2,
+      "span_rate_med": 0.4676,
+      "span_cM_med": 0.02301,
+      "span_cM_p90": 0.09148,
+      "within_med": 0.053,
+      "d_xy_med": 2.367
+    },
+    "regimes": {
+      "C_MidLatePleist_130ka": {
+        "n_loci": 1107,
+        "effective_Gb": 0.3843,
+        "loci_per_Gb": 2880.2,
+        "loci_per_Gb_ci95": [
+          2735.1,
+          3030.9
+        ],
+        "span_rate_med": 0.3955,
+        "span_cM_med": 0.02177,
+        "span_cM_med_ci95": [
+          0.01874,
+          0.02416
+        ],
+        "span_cM_p90": 0.08618,
+        "within_med": 0.02,
+        "d_xy_med": 2.343,
+        "d_xy_med_ci95": [
+          2.301,
+          2.395
+        ],
+        "composite_ks": 0.1094,
+        "composite_ks_ci95": [
+          0.0944,
+          0.1331
+        ]
+      },
+      "E_WeakAFRStructure_Ragsdale": {
+        "n_loci": 909,
+        "effective_Gb": 0.3874,
+        "loci_per_Gb": 2346.5,
+        "loci_per_Gb_ci95": [
+          2215.4,
+          2482.1
+        ],
+        "span_rate_med": 0.329,
+        "span_cM_med": 0.01535,
+        "span_cM_med_ci95": [
+          0.014,
+          0.01685
+        ],
+        "span_cM_p90": 0.06195,
+        "within_med": 0.0369,
+        "d_xy_med": 2.261,
+        "d_xy_med_ci95": [
+          2.23,
+          2.287
+        ],
+        "composite_ks": 0.1288,
+        "composite_ks_ci95": [
+          0.1121,
+          0.1562
+        ]
+      },
+      "A_RecentGhost_18ka": {
+        "n_loci": 683,
+        "effective_Gb": 0.3626,
+        "loci_per_Gb": 1883.6,
+        "loci_per_Gb_ci95": [
+          1748.0,
+          2023.2
+        ],
+        "span_rate_med": 0.3008,
+        "span_cM_med": 0.01294,
+        "span_cM_med_ci95": [
+          0.01153,
+          0.01543
+        ],
+        "span_cM_p90": 0.05522,
+        "within_med": 0.0352,
+        "d_xy_med": 2.241,
+        "d_xy_med_ci95": [
+          2.198,
+          2.295
+        ],
+        "composite_ks": 0.1602,
+        "composite_ks_ci95": [
+          0.1405,
+          0.1874
+        ]
+      },
+      "B_LatePleist_45ka": {
+        "n_loci": 718,
+        "effective_Gb": 0.3632,
+        "loci_per_Gb": 1977.0,
+        "loci_per_Gb_ci95": [
+          1842.7,
+          2120.1
+        ],
+        "span_rate_med": 0.276,
+        "span_cM_med": 0.0129,
+        "span_cM_med_ci95": [
+          0.01187,
+          0.01454
+        ],
+        "span_cM_p90": 0.05147,
+        "within_med": 0.0333,
+        "d_xy_med": 2.251,
+        "d_xy_med_ci95": [
+          2.223,
+          2.295
+        ],
+        "composite_ks": 0.1731,
+        "composite_ks_ci95": [
+          0.1597,
+          0.1922
+        ]
+      },
+      "D_PureILS_Panmictic": {
+        "n_loci": 1217,
+        "effective_Gb": 0.3951,
+        "loci_per_Gb": 3080.2,
+        "loci_per_Gb_ci95": [
+          2892.2,
+          3265.5
+        ],
+        "span_rate_med": 0.3159,
+        "span_cM_med": 0.01621,
+        "span_cM_med_ci95": [
+          0.01505,
+          0.01801
+        ],
+        "span_cM_p90": 0.06329,
+        "within_med": 0.0364,
+        "d_xy_med": 2.64,
+        "d_xy_med_ci95": [
+          2.582,
+          2.704
+        ],
+        "composite_ks": 0.1477,
+        "composite_ks_ci95": [
+          0.1309,
+          0.171
+        ]
+      }
+    },
+    "pairwise_vs_C": {
+      "E_WeakAFRStructure_Ragsdale": {
+        "delta_ks_mean": 0.0201,
+        "delta_ks_ci95": [
+          -0.0028,
+          0.0443
+        ],
+        "boot_p_two_sided": 0.086
+      },
+      "A_RecentGhost_18ka": {
+        "delta_ks_mean": 0.0509,
+        "delta_ks_ci95": [
+          0.0266,
+          0.0753
+        ],
+        "boot_p_two_sided": 0.002
+      },
+      "B_LatePleist_45ka": {
+        "delta_ks_mean": 0.0631,
+        "delta_ks_ci95": [
+          0.0411,
+          0.0851
+        ],
+        "boot_p_two_sided": 0.0
+      },
+      "D_PureILS_Panmictic": {
+        "delta_ks_mean": 0.0383,
+        "delta_ks_ci95": [
+          0.0198,
+          0.0564
+        ],
+        "boot_p_two_sided": 0.0
+      }
+    }
+  }
+}
